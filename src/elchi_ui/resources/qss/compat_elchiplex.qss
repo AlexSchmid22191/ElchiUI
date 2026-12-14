@@ -1,0 +1,38 @@
+/* Rules only Elchiplex uses that are unscoped or would restyle widgets of other apps.
+   Load on top of the base stylesheet: elchi_ui.load_stylesheet(extra=["compat_elchiplex"]) */
+
+QLabel#Icon{background-color: #2A2D56;}
+QToolTip{background-color: #2A2D56; border:1px solid #15183b; color: #7b8ccb; selection-background-color: #393b67; outline: 0}
+ElchDeviceMenu{background-color: #2A2D56;}
+QLabel{color: #7b8ccb; font: 11pt "Roboto Light";}
+QLabel#Header{font: 14pt "Roboto";}
+QPushButton{background:#2A2D56; color:#7b8ccb; border:1px solid #15183b; padding: 2px; font: 11pt "Roboto Light";}
+QPushButton:hover{background: #373a62; color: #7b8ccb;}
+QPushButton:checked:hover{background: #373a62; color: #7b8ccb;}
+QPushButton:checked{background: #343760; color: #7b8ccb;}
+QPushButton#Refresh{icon: url(icons:Refresh.png);}
+QPushButton#Refresh:hover{icon: url(icons:Refresh_Glow.png);}
+QPushButton#Refresh:checked{icon: url(icons:Refresh_Glow.png);}
+QPushButton#Connect{icon: url(icons:Connect.png);}
+QPushButton#Connect:hover{icon: url(icons:Connect_Glow.png);}
+QPushButton#Connect:checked{icon: url(icons:Connect_Glow.png);}
+ElchDeviceMenu QComboBox{background-color:#2A2D56; border: 1px solid #15183b; color: #7b8ccb; font: 11pt "Roboto Light";}
+ElchDeviceMenu QComboBox:on{background-color: #252a4e; color: #7f8ab7;}
+ElchDeviceMenu QComboBox::drop-down{border:none;}
+ElchDeviceMenu QComboBox::down-arrow{image: url(icons:Down.png); width: 10px;}
+ElchDeviceMenu QComboBox::down-arrow:on{image: url(icons:Down_Glow.png); width: 10px;}
+ElchDeviceMenu QComboBox::down-arrow:hover{image: url(icons:Down_Glow.png); width: 10px;}
+ElchDeviceMenu QToolTip{background-color: #2A2D56; color: #7b8ccb; font: 11pt "Roboto Light"; border: 1px solid #15183b;}
+ElchDeviceMenu QAbstractItemView{background-color: #2A2D56; border:1px solid #15183b; color: #7b8ccb; selection-background-color: #393b67; outline: 0}
+ElchMenuPages QRadioButton{color: #7b8ccb; font: 11pt "Roboto Light"}
+ElchMenuPages QRadioButton::indicator{width:15px; height: 15px}
+ElchMenuPages QRadioButton::indicator:unchecked{image: url(icons:Radio_Off.png)}
+ElchMenuPages QRadioButton::indicator:unchecked:hover{image: url(icons:Radio_Off_Glow.png)}
+ElchMenuPages QRadioButton::indicator:checked{image: url(icons:Radio_On.png)}
+ElchMenuPages QRadioButton::indicator:checked:hover{image: url(icons:Radio_On_Glow.png);}
+QCheckBox{color: #7b8ccb; font: 11pt "Roboto Light";}
+QCheckBox::indicator{width:15px; height: 15px;}
+QCheckBox::indicator:unchecked{image: url(icons:Radio_Off.png);}
+QCheckBox::indicator:unchecked:hover{image: url(icons:Radio_Off_Glow.png);}
+QCheckBox::indicator:checked{image: url(icons:Radio_On.png);}
+QCheckBox::indicator:checked:hover{image: url(icons:Radio_On_Glow.png);}

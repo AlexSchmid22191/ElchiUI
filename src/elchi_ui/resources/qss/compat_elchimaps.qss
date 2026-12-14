@@ -1,0 +1,16 @@
+/* Rules only ElchiMaps uses that are unscoped or would restyle widgets of other apps.
+   Load on top of the base stylesheet: elchi_ui.load_stylesheet(extra=["compat_elchimaps"]) */
+
+QCheckBox{color: #7b8ccb; font: 11pt "Roboto Light"}
+QCheckBox::indicator{width:15px; height: 15px}
+QCheckBox::indicator:unchecked{image: url(icons:Radio_Off.png)}
+QCheckBox::indicator:unchecked:hover{image: url(icons:Radio_Off_Glow.png)}
+QCheckBox::indicator:checked{image: url(icons:Radio_On.png)}
+QCheckBox::indicator:checked:hover{image: url(icons:Radio_On_Glow.png)}
+ElchMenu QPushButton#Start{icon: url(icons:Start.png)}
+ElchMenu QPushButton#Start:hover{icon: url(icons:Start_Glow.png)}
+ElchMenu QPushButton#Start:checked{icon: url(icons:Start_Glow.png)}
+ElchMenu QPushButton#Clear{icon: url(icons:Clear.png)}
+ElchMenu QPushButton#Clear:hover{icon: url(icons:Clear_Glow.png)}
+ElchMenu QPushButton#Export{icon: url(icons:Export.png)}
+ElchMenu QPushButton#Export:hover{icon: url(icons:Export_Glow.png)}

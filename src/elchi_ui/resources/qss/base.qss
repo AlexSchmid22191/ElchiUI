@@ -1,0 +1,194 @@
+/* Elchi base stylesheet. Origin: ElchiTools (HeaterControl). */
+
+ElchMainWindow{background-color:#181C3F}
+
+QDialog{background-color:#2A2D56; border:1px solid #15183b}
+QDialog QLabel{color: #7b8ccb; font: 11pt "Roboto Light";}
+QDialog QLabel#Header{font: 14pt "Roboto"}
+QDialog QPushButton{background:#2A2D56; color:#7b8ccb; border:1px solid #15183b; padding: 2px; font: 11pt "Roboto Light";}
+QDialog QPushButton:hover{background: #434778; color: #7b8ccb}
+QDialog QPushButton:checked:hover{background: #434778; color: #7b8ccb}
+QDialog QPushButton:checked{background: #434778; color: #7b8ccb}
+
+ResConfDialog{background-color:#2A2D56; border:1px solid #15183b}
+ResConfDialog QLabel{color: #7b8ccb; font: 11pt "Roboto Light";}
+ResConfDialog QLabel#Header{font: 14pt "Roboto"}
+ResConfDialog QPushButton{background:#2A2D56; color:#7b8ccb; border:1px solid #15183b; padding: 2px; font: 11pt "Roboto Light";}
+ResConfDialog QPushButton:hover{background: #434778; color: #7b8ccb}
+ResConfDialog QPushButton:checked:hover{background: #434778; color: #7b8ccb}
+ResConfDialog QPushButton:checked{background: #434778; color: #7b8ccb}
+
+CalDialog{background-color:#2A2D56; border:1px solid #15183b}
+CalDialog QLabel{color: #7b8ccb; font: 11pt "Roboto Light";}
+CalDialog QLabel#Header{font: 14pt "Roboto"}
+CalDialog QPushButton{background:#2A2D56; color:#7b8ccb; border:1px solid #15183b; padding: 2px; font: 11pt "Roboto Light";}
+CalDialog QPushButton:hover{background: #434778; color: #7b8ccb}
+CalDialog QPushButton:checked:hover{background: #434778; color: #7b8ccb}
+CalDialog QPushButton:checked{background: #434778; color: #7b8ccb}
+
+QTextBrowser{background-color:#2A2D56; border:1px solid #15183b}
+
+QToolButton{background:#2A2D56; color:#7b8ccb; border:1px solid #15183b; padding: 2px; font: 11pt "Roboto Light";}
+QToolButton:hover{background: #434778; color: #7b8ccb}
+QToolButton#up{background: url(icons:Up.png) center no-repeat ; border: none}
+QToolButton#up:hover{background: url(icons:Up_Glow.png) center no-repeat ; border: none}
+QToolButton#down{background: url(icons:Down.png) center no-repeat ; border: none}
+QToolButton#down:hover{background: url(icons:Down_Glow.png) center no-repeat ; border: none}
+QToolButton#clear{background: url(icons:Clear.png) center no-repeat ; border: none}
+QToolButton#clear:hover{background: url(icons:Clear_Glow.png) center no-repeat ; border: none}
+
+/*Styling of the Status Bar*/
+ElchStatusBar{background-color: #2A2D56; color:#7b8ccb;}
+ElchStatusBar QLabel#label{color: #7b8ccb; font: 8pt "Roboto Light";}
+ElchStatusBar QLabel#value{color: #7b8ccb; font: 14pt "Roboto";}
+
+/*Styling of the Notification Bar*/
+ElchNotificationBar{background-color: #2A2D56; color:#7b8ccb;}
+ElchNotificationBar QLabel{color: #7b8ccb; font: 10pt "Roboto Light";}
+
+
+/*Styling of the Title Bar*/
+ElchTitlebar QToolButton#About{background: url(icons:About.png) center no-repeat; border:none;}
+ElchTitlebar QToolButton#About:hover{background:url(icons:About_Hover.png) center no-repeat ; border: none}
+ElchTitlebar QToolButton#Close{background: url(icons:Quit.png) center no-repeat; border:none;}
+ElchTitlebar QToolButton#Close:hover{background:url(icons:Quit_Hover.png) center no-repeat ; border: none}
+ElchTitlebar QToolButton#Minimize{background: url(icons:Minimize.png) center no-repeat; border:none;}
+ElchTitlebar QToolButton#Minimize:hover{background: url(icons:Minimize_Hover.png) center no-repeat ; border: none}
+
+
+/*Styling of the Ribbon*/
+ElchRibbon{background-color:#2A2D56;}
+ElchRibbon QPushButton:checked{background-color: #181C3F}
+
+ElchRibbon QPushButton#Devices{border-image: url(icons:Devices.png)}
+ElchRibbon QPushButton#Devices:hover{border-image: url(icons:Devices_Glow.png)}
+ElchRibbon QPushButton#Devices:checked{border-image: url(icons:Devices_Glow.png)}
+
+ElchRibbon QPushButton#Control{border-image: url(icons:Control.png)}
+ElchRibbon QPushButton#Control:hover{border-image: url(icons:Control_Glow.png)}
+ElchRibbon QPushButton#Control:checked{border-image: url(icons:Control_Glow.png)}
+
+ElchRibbon QPushButton#PID{border-image: url(icons:PID.png)}
+ElchRibbon QPushButton#PID:hover{border-image: url(icons:PID_Glow.png)}
+ElchRibbon QPushButton#PID:checked{border-image: url(icons:PID_Glow.png)}
+
+ElchRibbon QPushButton#Plotting{border-image: url(icons:Plotting.png)}
+ElchRibbon QPushButton#Plotting:hover{border-image: url(icons:Plotting_Glow.png)}
+ElchRibbon QPushButton#Plotting:checked{border-image: url(icons:Plotting_Glow.png)}
+
+ElchRibbon QPushButton#Programmer{border-image: url(icons:Programmer.png)}
+ElchRibbon QPushButton#Programmer:hover{border-image: url(icons:Programmer_Glow.png)}
+ElchRibbon QPushButton#Programmer:checked{border-image: url(icons:Programmer_Glow.png)}
+
+ElchRibbon QPushButton#Shutdown{border-image: url(icons:Shutdown.png)}
+ElchRibbon QPushButton#Shutdown:hover{border-image: url(icons:Shutdown_Glow.png)}
+ElchRibbon QPushButton#Shutdown:checked{border-image: url(icons:Shutdown_Glow.png)}
+
+
+/*Styling of the ElchMenu*/
+ElchMenu{background-color: #2A2D56;}
+ElchMenu QLabel{color: #7b8ccb; font: 11pt "Roboto Light";}
+ElchMenu QLabel#Header{font: 14pt "Roboto"}
+
+/*Buttons*/
+ElchMenu QPushButton{background:#2A2D56; color:#7b8ccb; border:1px solid #15183b; padding: 2px; font: 11pt "Roboto Light";}
+ElchMenu QPushButton:hover{background: #434778; color: #7b8ccb}
+ElchMenu QPushButton:checked:hover{background: #434778; color: #7b8ccb}
+ElchMenu QPushButton:checked{background: #3c406b; color: #7b8ccb}
+ElchMenu QPushButton:disabled{background: #2b2d4d; color: #7b8ccb}
+
+ElchMenu QPushButton#Refresh{icon: url(icons:Refresh.png)}
+ElchMenu QPushButton#Refresh:hover{icon: url(icons:Refresh_Glow.png)}
+ElchMenu QPushButton#Refresh:checked{icon: url(icons:Refresh_Glow.png)}
+
+/*Comboboxes*/
+ElchMenu QComboBox{background-color:#2A2D56; border: 1px solid #15183b; color: #7b8ccb; font: 11pt "Roboto Light"; padding: 2px}
+ElchMenu QComboBox:on{background-color: #252a4e; color: #7f8ab7;}
+ElchMenu QComboBox::drop-down{border:none}
+ElchMenu QComboBox::down-arrow{image: url(icons:Down.png); width: 10px}
+ElchMenu QComboBox::down-arrow:on{image: url(icons:Down_Glow.png); width: 10px}
+ElchMenu QComboBox::down-arrow:hover{image: url(icons:Down_Glow.png); width: 10px}
+ElchMenu QComboBox QAbstractItemView{background-color: #2A2D56; border:1px solid #15183b; color: #7b8ccb;}
+ElchMenu QToolTip{background-color: #2A2D56; color: #7b8ccb; font: 11pt "Roboto Light"; border: 1px solid #15183b}
+ElchMenu QComboBox:disabled{background-color:#2b2d4d}
+
+
+ElchMenu QAbstractItemView {background-color: #2A2D56; border:1px solid #15183b; color: #7b8ccb;
+    selection-background-color: #393b67; outline: 0}
+
+/*Spinboxes*/
+ElchMenu QAbstractSpinBox{background-color:#2A2D56; border: 1px solid #15183b;  ; color: #7b8ccb; font: 11pt "Roboto Light";}
+ElchMenu QAbstractSpinBox:disabled{background-color:#2b2d4d}
+ElchMenu QAbstractSpinBox:focus{selection-background-color:#393b67; selection-color: #7b8ccb;}
+ElchMenu QAbstractSpinBox::up-button {image: url(icons:Up.png); width: 10px}
+ElchMenu QAbstractSpinBox::up-button:hover {image: url(icons:Up_Glow.png); width: 10px}
+ElchMenu QAbstractSpinBox::down-button {image: url(icons:Down.png); width: 10px}
+ElchMenu QAbstractSpinBox::down-button:hover {image: url(icons:Down_Glow.png); width: 10px}
+
+
+/*Radiobuttons*/
+ElchMenu QRadioButton{color: #7b8ccb; font: 11pt "Roboto Light"; padding: 0px; margin: 0px; }
+ElchMenu QRadioButton::indicator{width:15px; height: 15px}
+ElchMenu QRadioButton::indicator:unchecked{image: url(icons:Radio_Off.png)}
+ElchMenu QRadioButton::indicator:unchecked:hover{image: url(icons:Radio_Off_Glow.png)}
+ElchMenu QRadioButton::indicator:checked{image: url(icons:Radio_On.png)}
+ElchMenu QRadioButton::indicator:checked:hover{image: url(icons:Radio_On_Glow.png)}
+
+/*Checkboxes*/
+ElchMenu QCheckBox{color: #7b8ccb; font: 11pt "Roboto Light"}
+ElchMenu QCheckBox::indicator{width:15px; height: 15px}
+ElchMenu QCheckBox::indicator:unchecked{image: url(icons:Radio_Off.png)}
+ElchMenu QCheckBox::indicator:unchecked:hover{image: url(icons:Radio_Off_Glow.png)}
+ElchMenu QCheckBox::indicator:checked{image: url(icons:Radio_On.png)}
+ElchMenu QCheckBox::indicator:checked:hover{image: url(icons:Radio_On_Glow.png)}
+
+/* Menu specific icons on buttons*/
+ElchDeviceMenu QPushButton{icon: url(icons:Connect.png)}
+ElchDeviceMenu QPushButton:hover{icon: url(icons:Connect_Glow.png)}
+ElchDeviceMenu QPushButton:checked{icon: url(icons:Connect_Glow.png)}
+
+ElchPlotMenu QPushButton#Start{icon: url(icons:Start.png)}
+ElchPlotMenu QPushButton#Start:hover{icon: url(icons:Start_Glow.png)}
+ElchPlotMenu QPushButton#Start:checked{icon: url(icons:Start_Glow.png)}
+ElchPlotMenu QPushButton#Clear{icon: url(icons:Clear.png)}
+ElchPlotMenu QPushButton#Clear:hover{icon: url(icons:Clear_Glow.png)}
+ElchPlotMenu QPushButton#Export{icon: url(icons:Export.png)}
+ElchPlotMenu QPushButton#Export:hover{icon: url(icons:Export_Glow.png)}
+
+ElchProgramMenu QPushButton#Start{icon: url(icons:Start.png)}
+ElchProgramMenu QPushButton#Start:hover{icon: url(icons:Start_Glow.png)}
+ElchProgramMenu QPushButton#Start:checked{icon: url(icons:Start_Glow.png)}
+
+
+/* ---- Additions from other Elchi apps (only affect widgets ElchiTools does not have) ---- */
+
+/* ElchiFlow */
+ElchPressureBar{background-color: #2A2D56; color:#7b8ccb;}
+ElchPressureBar QLabel#label{color: #7b8ccb; font: 8pt "Roboto Light";}
+ElchPressureBar QLabel#value{color: #7b8ccb; font: 14pt "Roboto";}
+ElchPlotMenu QPushButton#Scale{icon: url(icons:Scale.png)}
+ElchPlotMenu QPushButton#Scale:hover{icon: url(icons:Scale_Glow.png)}
+
+/* ElchiLab */
+#CycleDialog{background-color: #2A2D56; border: 1px solid #15183b;}
+#CycleDialog QLabel{color: #7b8ccb; font: 11pt "Roboto Light";}
+#CycleDialog QLabel#Header{font: 14pt "Roboto";}
+#CycleDialog QPushButton{background: #2A2D56; color: #7b8ccb; border: 1px solid #15183b; padding: 2px; font: 11pt "Roboto Light";}
+#CycleDialog QPushButton:hover{background: #434778; color: #7b8ccb;}
+#CycleDialog QPushButton:checked{background: #434778; color: #7b8ccb;}
+#CycleDialog QPushButton:checked:hover{background: #434778; color: #7b8ccb;}
+
+/* ElchiMaps */
+ElchRibbon QPushButton#ESV{border-image: url(icons:ESV.png)}
+ElchRibbon QPushButton#ESV:hover{border-image: url(icons:ESV_Glow.png)}
+ElchRibbon QPushButton#ESV:checked{border-image: url(icons:ESV_Glow.png)}
+ElchRibbon QPushButton#RSM{border-image: url(icons:RSM.png)}
+ElchRibbon QPushButton#RSM:hover{border-image: url(icons:RSM_Glow.png)}
+ElchRibbon QPushButton#RSM:checked{border-image: url(icons:RSM_Glow.png)}
+ElchEwaldControl{background-color: #2A2D56;}
+ElchEwaldControl QLabel{color: #7b8ccb; font: 11pt "Roboto Light";}
+ElchEwaldControl QLabel#Header{font: 14pt "Roboto"}
+
+/* Elchiplex */
+ElchRelayControl{background-color: #2A2D56;}
+ElchPresets{background-color: #2A2D56;}
