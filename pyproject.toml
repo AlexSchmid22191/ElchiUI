@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "elchi_ui"
-version = "0.1.0"
+version = "0.1.1"
 description = "Shared look (stylesheets, icons, fonts, plot style) and widgets of the Elchi applications"
 readme = "README.md"
 license = "GPL-3.0-or-later"
@@ -20,4 +20,4 @@ Source = "https://github.com/AlexSchmid22191/ElchiUI"
 hook-dirs = "elchi_ui.__pyinstaller:get_hook_dirs"
 
 [tool.setuptools.package-data]
-elchi_ui = ["resources/**/*", "resources/*"]
+elchi_ui = ["resources/**/*", "resources/*", "py.typed"]

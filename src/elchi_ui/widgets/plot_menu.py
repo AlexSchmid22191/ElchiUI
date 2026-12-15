@@ -40,7 +40,7 @@ class ElchPlotMenu(QWidget):
         for button in self.buttons.values():
             vbox.addWidget(button)
         if 'Start' in self.buttons:
-            self.buttons['Start'].clicked.connect(self.start_toggled.emit)
+            self.buttons['Start'].clicked.connect(lambda: self.start_toggled.emit(self.buttons['Start'].isChecked()))
         if 'Clear' in self.buttons:
             self.buttons['Clear'].clicked.connect(self.clear_plot)
         if 'Export' in self.buttons:

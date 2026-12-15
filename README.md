@@ -14,7 +14,7 @@ pip install -e ../ElchiUI
 For releases, pin a tagged version in the app's `requirements.txt`:
 
 ```
-elchi_ui @ git+https://github.com/AlexSchmid22191/ElchiUI.git@v0.1.0
+elchi_ui @ git+https://github.com/AlexSchmid22191/ElchiUI.git@v0.1.1
 ```
 
 ## Usage
